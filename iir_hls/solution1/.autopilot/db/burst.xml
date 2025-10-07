@@ -1,0 +1,12 @@
+<VitisHLS:BurstInfo>
+    <burst group="BURST_VERBOSE_MISSED" fe_name="UnknownUnderlyingObjectMissed" src_info="iir.cpp:17:16" msg_id="214-117" msg_severity="INFO" msg_body="Cannot find or modify the underlying object pointed by _ZZ3iiriRiE3xn1" ID="bb0.load.4" VarName="_ZZ3iiriRiE3xn1"/>
+    <burst group="BURST_VERBOSE_MISSED" fe_name="UnknownUnderlyingObjectMissed" src_info="iir.cpp:17:23" msg_id="214-117" msg_severity="INFO" msg_body="Cannot find or modify the underlying object pointed by _ZZ3iiriRiE3xn2" ID="bb0.load.6" VarName="_ZZ3iiriRiE3xn2"/>
+    <burst group="BURST_VERBOSE_MISSED" fe_name="UnknownUnderlyingObjectMissed" src_info="iir.cpp:17:30" msg_id="214-117" msg_severity="INFO" msg_body="Cannot find or modify the underlying object pointed by _ZZ3iiriRiE3yn1" ID="bb0.load.9" VarName="_ZZ3iiriRiE3yn1"/>
+    <burst group="BURST_VERBOSE_MISSED" fe_name="UnknownUnderlyingObjectMissed" src_info="iir.cpp:17:37" msg_id="214-117" msg_severity="INFO" msg_body="Cannot find or modify the underlying object pointed by _ZZ3iiriRiE3yn2" ID="bb0.load.12" VarName="_ZZ3iiriRiE3yn2"/>
+    <burst group="BURST_VERBOSE_MISSED" fe_name="UnknownUnderlyingObjectMissed" src_info="iir.cpp:19:5" msg_id="214-117" msg_severity="INFO" msg_body="Cannot find or modify the underlying object pointed by _ZZ3iiriRiE3xn2" ID="bb0.store.16" VarName="_ZZ3iiriRiE3xn2"/>
+    <burst group="BURST_VERBOSE_MISSED" fe_name="UnknownUnderlyingObjectMissed" src_info="iir.cpp:20:5" msg_id="214-117" msg_severity="INFO" msg_body="Cannot find or modify the underlying object pointed by _ZZ3iiriRiE3xn1" ID="bb0.store.17" VarName="_ZZ3iiriRiE3xn1"/>
+    <burst group="BURST_VERBOSE_MISSED" fe_name="UnknownUnderlyingObjectMissed" src_info="iir.cpp:22:5" msg_id="214-117" msg_severity="INFO" msg_body="Cannot find or modify the underlying object pointed by _ZZ3iiriRiE3yn2" ID="bb0.store.18" VarName="_ZZ3iiriRiE3yn2"/>
+    <burst group="BURST_VERBOSE_MISSED" fe_name="UnknownUnderlyingObjectMissed" src_info="iir.cpp:23:5" msg_id="214-117" msg_severity="INFO" msg_body="Cannot find or modify the underlying object pointed by _ZZ3iiriRiE3yn1" ID="bb0.store.19" VarName="_ZZ3iiriRiE3yn1"/>
+    <burst group="BURST_VERBOSE_MISSED" fe_name="UnknownUnderlyingObjectMissed" src_info="iir.cpp:25:3" msg_id="214-117" msg_severity="INFO" msg_body="Cannot find or modify the underlying object pointed by 1" ID="bb0.store.20" VarName="1"/>
+</VitisHLS:BurstInfo>
+

@@ -1,0 +1,49 @@
+INFO: Applying HLS Y2K22 patch v1.2 for IP revision
+INFO: [HLS 200-10] Running '/tools/Xilinx/Vitis_HLS/2020.2/bin/unwrapped/lnx64.o/vitis_hls'
+INFO: [HLS 200-10] For user 'saad' on host 'saad-Legion-5-15ACH6H' (Linux_x86_64 version 5.15.0-139-generic) on Tue Oct 07 14:36:45 CEST 2025
+INFO: [HLS 200-10] On os Ubuntu 20.04.6 LTS
+INFO: [HLS 200-10] In directory '/home/saad/Xilinx_cora/HLS_labs/LAB11_HLS'
+Sourcing Tcl script '/home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir_hls/solution1/csim.tcl'
+INFO: [HLS 200-1510] Running: open_project iir_hls 
+INFO: [HLS 200-10] Opening project '/home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir_hls'.
+INFO: [HLS 200-1510] Running: set_top iir 
+INFO: [HLS 200-1510] Running: add_files iir.cpp 
+INFO: [HLS 200-10] Adding design file 'iir.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files iir.h 
+INFO: [HLS 200-10] Adding design file 'iir.h' to the project
+INFO: [HLS 200-1510] Running: add_files -tb iir_tb.cpp 
+INFO: [HLS 200-10] Adding test bench file 'iir_tb.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files -tb iir_tb.h 
+INFO: [HLS 200-10] Adding test bench file 'iir_tb.h' to the project
+INFO: [HLS 200-1510] Running: open_solution solution1 -flow_target vivado 
+INFO: [HLS 200-10] Opening solution '/home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir_hls/solution1'.
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-10] Setting target device to 'xc7z020-clg400-1'
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see www.xilinx.com/cgi-bin/docs/rdoc?v=2020.2;t=hls+guidance;d=200-1505.html
+INFO: [HLS 200-1510] Running: set_part xc7z020clg400-1 
+INFO: [HLS 200-1510] Running: create_clock -period 10 -name default 
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1510] Running: csim_design -quiet 
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch GCC as the compiler.
+   Compiling ../../../../iir_tb.cpp in debug mode
+   Generating csim.exe
+--- Running HLS Simulation (Sample by Sample) ---
+
+--- Running Golden Reference Model ---
+
+--- Comparison ---
+y_hw[0] = 6000 (Scaled: 6) (Match)
+y_hw[1] = -11000 (Scaled: -11) (Match)
+y_hw[2] = 48000 (Scaled: 48) (Match)
+y_hw[3] = -128000 (Scaled: -128) (Match)
+y_hw[4] = 408000 (Scaled: 408) (Match)
+y_hw[5] = -1199000 (Scaled: -1199) (Match)
+y_hw[6] = 3630000 (Scaled: 3630) (Match)
+y_hw[7] = -10856000 (Scaled: -10856) (Match)
+
+Test Passed! Both hardware and golden model outputs are successfully aligned.
+INFO: [SIM 211-1] CSim done with 0 errors.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+INFO: [HLS 200-111] Finished Command csim_design CPU user time: 0.73 seconds. CPU system time: 0.25 seconds. Elapsed time: 0.96 seconds; current allocated memory: 223.995 MB.

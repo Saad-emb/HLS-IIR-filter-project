@@ -1,0 +1,133 @@
+y_hw[0] = 6
+y_hw[1] = -11
+y_hw[2] = 48
+y_hw[3] = -128
+y_hw[4] = 408
+y_hw[5] = -1199
+y_hw[6] = 3630
+y_hw[7] = -10856
+Test Passed! 
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: /tools/Xilinx/Vivado/2020.2/bin/unwrapped/lnx64.o/xelab xil_defaultlib.apatb_iir_top glbl -prj iir.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims_ver -L xpm -L floating_point_v7_0_18 -L floating_point_v7_1_11 --lib ieee_proposed=./ieee_proposed -s iir -debug wave 
+Multi-threading is on. Using 10 slave threads.
+WARNING: [XSIM 43-3431] One or more environment variables have been detected which affect the operation of the C compiler. These are typically not set in standard installations and are not tested by Xilinx, however they may be appropriate for your system, so the flow will attempt to continue.  If errors occur, try running xelab with the "-mt off -v 1" switches to see more information from the C compiler. The following environment variables have been detected:
+    LIBRARY_PATH
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir_hls/solution1/sim/verilog/glbl.v" into library work
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir_hls/solution1/sim/verilog/iir.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module iir
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir_hls/solution1/sim/verilog/iir.autotb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module apatb_iir_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir_hls/solution1/sim/verilog/sample_manager.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir_hls/solution1/sim/verilog/df_fifo_interface.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir_hls/solution1/sim/verilog/nodf_module_monitor.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir_hls/solution1/sim/verilog/csv_file_dump.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir_hls/solution1/sim/verilog/dump_file_agent.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir_hls/solution1/sim/verilog/dataflow_monitor.sv" into library xil_defaultlib
+WARNING: [VRFC 10-3609] overwriting previous definition of interface 'df_fifo_intf' [df_fifo_interface.sv:4]
+WARNING: [VRFC 10-3609] overwriting previous definition of interface 'nodf_module_intf' [nodf_module_interface.sv:4]
+INFO: [VRFC 10-311] analyzing module dataflow_monitor
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir_hls/solution1/sim/verilog/df_process_monitor.sv" into library xil_defaultlib
+WARNING: [VRFC 10-3609] overwriting previous definition of interface 'df_process_intf' [df_process_interface.sv:4]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir_hls/solution1/sim/verilog/sample_agent.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir_hls/solution1/sim/verilog/df_fifo_monitor.sv" into library xil_defaultlib
+WARNING: [VRFC 10-3609] overwriting previous definition of interface 'df_fifo_intf' [df_fifo_interface.sv:4]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir_hls/solution1/sim/verilog/nodf_module_interface.sv" into library xil_defaultlib
+WARNING: [VRFC 10-3609] overwriting previous definition of interface 'nodf_module_intf' [/home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir_hls/solution1/sim/verilog/nodf_module_interface.sv:4]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir_hls/solution1/sim/verilog/df_process_interface.sv" into library xil_defaultlib
+WARNING: [VRFC 10-3609] overwriting previous definition of interface 'df_process_intf' [/home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir_hls/solution1/sim/verilog/df_process_interface.sv:4]
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package xil_defaultlib.$unit_dataflow_monitor_sv
+Compiling module xil_defaultlib.iir
+Compiling module xil_defaultlib.nodf_module_intf
+Compiling module xil_defaultlib.dataflow_monitor
+Compiling module xil_defaultlib.apatb_iir_top
+Compiling module work.glbl
+Built simulation snapshot iir
+
+****** Webtalk v2020.2 (64-bit)
+  **** SW Build 3064766 on Wed Nov 18 09:12:47 MST 2020
+  **** IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source /home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir_hls/solution1/sim/verilog/xsim.dir/iir/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Tue Oct  7 13:31:06 2025...
+
+****** xsim v2020.2 (64-bit)
+  **** SW Build 3064766 on Wed Nov 18 09:12:47 MST 2020
+  **** IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/iir/xsim_script.tcl
+# xsim {iir} -view {{iir_dataflow_ana.wcfg}} -tclbatch {iir.tcl} -protoinst {iir.protoinst}
+Vivado Simulator 2020.2
+INFO: [Wavedata 42-565] Reading protoinst file iir.protoinst
+Time resolution is 1 ps
+open_wave_config iir_dataflow_ana.wcfg
+source iir.tcl
+## log_wave -r /
+WARNING: [Simtcl 6-197] One or more HDL objects could not be logged because of object type or size limitations.  To see details please rerun the command with -verbose (-v).
+## set designtopgroup [add_wave_group "Design Top Signals"]
+## set coutputgroup [add_wave_group "C Outputs" -into $designtopgroup]
+## set y_group [add_wave_group y(wire) -into $coutputgroup]
+## add_wave /apatb_iir_top/AESL_inst_iir/y_ap_vld -into $y_group -color #ffff00 -radix hex
+## add_wave /apatb_iir_top/AESL_inst_iir/y -into $y_group -radix hex
+## set cinputgroup [add_wave_group "C Inputs" -into $designtopgroup]
+## set x_group [add_wave_group x(wire) -into $cinputgroup]
+## add_wave /apatb_iir_top/AESL_inst_iir/x -into $x_group -radix hex
+## set resetgroup [add_wave_group "Reset" -into $designtopgroup]
+## add_wave /apatb_iir_top/AESL_inst_iir/ap_rst -into $resetgroup
+## set clockgroup [add_wave_group "Clock" -into $designtopgroup]
+## add_wave /apatb_iir_top/AESL_inst_iir/ap_clk -into $clockgroup
+## set testbenchgroup [add_wave_group "Test Bench Signals"]
+## set tbinternalsiggroup [add_wave_group "Internal Signals" -into $testbenchgroup]
+## set tb_simstatus_group [add_wave_group "Simulation Status" -into $tbinternalsiggroup]
+## set tb_portdepth_group [add_wave_group "Port Depth" -into $tbinternalsiggroup]
+## add_wave /apatb_iir_top/AUTOTB_TRANSACTION_NUM -into $tb_simstatus_group -radix hex
+## add_wave /apatb_iir_top/ready_cnt -into $tb_simstatus_group -radix hex
+## add_wave /apatb_iir_top/done_cnt -into $tb_simstatus_group -radix hex
+## add_wave /apatb_iir_top/LENGTH_x -into $tb_portdepth_group -radix hex
+## add_wave /apatb_iir_top/LENGTH_y -into $tb_portdepth_group -radix hex
+## set tbcoutputgroup [add_wave_group "C Outputs" -into $testbenchgroup]
+## set tb_y_group [add_wave_group y(wire) -into $tbcoutputgroup]
+## add_wave /apatb_iir_top/y_ap_vld -into $tb_y_group -color #ffff00 -radix hex
+## add_wave /apatb_iir_top/y -into $tb_y_group -radix hex
+## set tbcinputgroup [add_wave_group "C Inputs" -into $testbenchgroup]
+## set tb_x_group [add_wave_group x(wire) -into $tbcinputgroup]
+## add_wave /apatb_iir_top/x -into $tb_x_group -radix hex
+## save_wave_config iir.wcfg
+## run all
+////////////////////////////////////////////////////////////////////////////////////
+// Inter-Transaction Progress: Completed Transaction / Total Transaction
+// Intra-Transaction Progress: Measured Latency / Latency Estimation * 100%
+//
+// RTL Simulation : "Inter-Transaction Progress" ["Intra-Transaction Progress"] @ "Simulation Time"
+////////////////////////////////////////////////////////////////////////////////////
+// RTL Simulation : 0 / 8 [0.00%] @ "125000"
+// RTL Simulation : 1 / 8 [0.00%] @ "155000"
+// RTL Simulation : 2 / 8 [0.00%] @ "165000"
+// RTL Simulation : 3 / 8 [0.00%] @ "175000"
+// RTL Simulation : 4 / 8 [0.00%] @ "185000"
+// RTL Simulation : 5 / 8 [0.00%] @ "195000"
+// RTL Simulation : 6 / 8 [0.00%] @ "205000"
+// RTL Simulation : 7 / 8 [0.00%] @ "215000"
+// RTL Simulation : 8 / 8 [100.00%] @ "225000"
+////////////////////////////////////////////////////////////////////////////////////
+$finish called at time : 265 ns : File "/home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir_hls/solution1/sim/verilog/iir.autotb.v" Line 255
+## quit
+INFO: [Common 17-206] Exiting xsim at Tue Oct  7 13:31:18 2025...
+y_hw[0] = 6
+y_hw[1] = -11
+y_hw[2] = 48
+y_hw[3] = -128
+y_hw[4] = 408
+y_hw[5] = -1199
+y_hw[6] = 3630
+y_hw[7] = -10856
+Test Passed! 

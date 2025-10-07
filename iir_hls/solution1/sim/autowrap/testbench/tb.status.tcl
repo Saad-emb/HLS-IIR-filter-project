@@ -1,0 +1,1 @@
+set ::AESL_AUTOSIM::gTopFileName /home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir_hls/solution1/./sim/autowrap/testbench/iir.cpp_pre.cpp.tb.cpp

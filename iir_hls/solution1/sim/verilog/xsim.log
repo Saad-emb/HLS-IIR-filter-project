@@ -1,0 +1,69 @@
+#-----------------------------------------------------------
+# xsim v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Tue Oct  7 13:31:07 2025
+# Process ID: 21274
+# Current directory: /home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir_hls/solution1/sim/verilog
+# Command line: xsim -mode tcl -source {xsim.dir/iir/xsim_script.tcl}
+# Log file: /home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir_hls/solution1/sim/verilog/xsim.log
+# Journal file: /home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir_hls/solution1/sim/verilog/xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/iir/xsim_script.tcl
+# xsim {iir} -view {{iir_dataflow_ana.wcfg}} -tclbatch {iir.tcl} -protoinst {iir.protoinst}
+Vivado Simulator 2020.2
+INFO: [Wavedata 42-565] Reading protoinst file iir.protoinst
+Time resolution is 1 ps
+open_wave_config iir_dataflow_ana.wcfg
+source iir.tcl
+## log_wave -r /
+WARNING: [Simtcl 6-197] One or more HDL objects could not be logged because of object type or size limitations.  To see details please rerun the command with -verbose (-v).
+## set designtopgroup [add_wave_group "Design Top Signals"]
+## set coutputgroup [add_wave_group "C Outputs" -into $designtopgroup]
+## set y_group [add_wave_group y(wire) -into $coutputgroup]
+## add_wave /apatb_iir_top/AESL_inst_iir/y_ap_vld -into $y_group -color #ffff00 -radix hex
+## add_wave /apatb_iir_top/AESL_inst_iir/y -into $y_group -radix hex
+## set cinputgroup [add_wave_group "C Inputs" -into $designtopgroup]
+## set x_group [add_wave_group x(wire) -into $cinputgroup]
+## add_wave /apatb_iir_top/AESL_inst_iir/x -into $x_group -radix hex
+## set resetgroup [add_wave_group "Reset" -into $designtopgroup]
+## add_wave /apatb_iir_top/AESL_inst_iir/ap_rst -into $resetgroup
+## set clockgroup [add_wave_group "Clock" -into $designtopgroup]
+## add_wave /apatb_iir_top/AESL_inst_iir/ap_clk -into $clockgroup
+## set testbenchgroup [add_wave_group "Test Bench Signals"]
+## set tbinternalsiggroup [add_wave_group "Internal Signals" -into $testbenchgroup]
+## set tb_simstatus_group [add_wave_group "Simulation Status" -into $tbinternalsiggroup]
+## set tb_portdepth_group [add_wave_group "Port Depth" -into $tbinternalsiggroup]
+## add_wave /apatb_iir_top/AUTOTB_TRANSACTION_NUM -into $tb_simstatus_group -radix hex
+## add_wave /apatb_iir_top/ready_cnt -into $tb_simstatus_group -radix hex
+## add_wave /apatb_iir_top/done_cnt -into $tb_simstatus_group -radix hex
+## add_wave /apatb_iir_top/LENGTH_x -into $tb_portdepth_group -radix hex
+## add_wave /apatb_iir_top/LENGTH_y -into $tb_portdepth_group -radix hex
+## set tbcoutputgroup [add_wave_group "C Outputs" -into $testbenchgroup]
+## set tb_y_group [add_wave_group y(wire) -into $tbcoutputgroup]
+## add_wave /apatb_iir_top/y_ap_vld -into $tb_y_group -color #ffff00 -radix hex
+## add_wave /apatb_iir_top/y -into $tb_y_group -radix hex
+## set tbcinputgroup [add_wave_group "C Inputs" -into $testbenchgroup]
+## set tb_x_group [add_wave_group x(wire) -into $tbcinputgroup]
+## add_wave /apatb_iir_top/x -into $tb_x_group -radix hex
+## save_wave_config iir.wcfg
+## run all
+////////////////////////////////////////////////////////////////////////////////////
+// Inter-Transaction Progress: Completed Transaction / Total Transaction
+// Intra-Transaction Progress: Measured Latency / Latency Estimation * 100%
+//
+// RTL Simulation : "Inter-Transaction Progress" ["Intra-Transaction Progress"] @ "Simulation Time"
+////////////////////////////////////////////////////////////////////////////////////
+// RTL Simulation : 0 / 8 [0.00%] @ "125000"
+// RTL Simulation : 1 / 8 [0.00%] @ "155000"
+// RTL Simulation : 2 / 8 [0.00%] @ "165000"
+// RTL Simulation : 3 / 8 [0.00%] @ "175000"
+// RTL Simulation : 4 / 8 [0.00%] @ "185000"
+// RTL Simulation : 5 / 8 [0.00%] @ "195000"
+// RTL Simulation : 6 / 8 [0.00%] @ "205000"
+// RTL Simulation : 7 / 8 [0.00%] @ "215000"
+// RTL Simulation : 8 / 8 [100.00%] @ "225000"
+////////////////////////////////////////////////////////////////////////////////////
+$finish called at time : 265 ns : File "/home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir_hls/solution1/sim/verilog/iir.autotb.v" Line 255
+## quit
+INFO: [Common 17-206] Exiting xsim at Tue Oct  7 13:31:18 2025...

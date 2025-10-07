@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<autopilotfilemapping:AutoPilotFileMapping xmlns:autopilotfilemapping="www.autoesl.com/autopilotfilemapping">
+  <source>
+    <originFiles name="iir.cpp" path="/home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir.cpp"/>
+    <originFiles name="iir.h" path="/home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir.h"/>
+  </source>
+  <testbench>
+    <originFiles name="iir_tb.cpp" path="/home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir_tb.cpp"/>
+    <originFiles name="iir_tb.h" path="/home/saad/Xilinx_cora/HLS_labs/LAB11_HLS/iir_tb.h"/>
+  </testbench>
+</autopilotfilemapping:AutoPilotFileMapping>
